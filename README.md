@@ -129,16 +129,16 @@ Collecting information is only one part of the process. Making that information 
 
 ### Monitoring Output
 
-![Monitoring Output](images/monitoring-output.png)
+![Monitoring Output](monitoring-output.png)
 
 ---
 
 ### Historical Dataset
 
-![CSV Dataset](images/books-csv.png)
+![CSV Dataset](books-csv.png)
 
 ---
 
 ### Email Notification
 
-![Email Alert](images/email-alert.png)
+![Email Alert](email-alert.png)
