@@ -92,7 +92,6 @@ Generate Email Alert
 Book Price Monitor.ipynb
 Books_V2.csv
 README.md
-requirements.txt
 ```
 
 ---
