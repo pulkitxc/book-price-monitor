@@ -123,3 +123,22 @@ This project wasn't about writing the shortest scraper possible.
 It was about thinking beyond data extraction.
 
 Collecting information is only one part of the process. Making that information persistent, comparing it over time, and reacting only when something meaningful changes turned out to be a much more interesting problem than scraping the page itself.
+
+
+## Screenshots
+
+### Monitoring Output
+
+![Monitoring Output](images/monitoring-output.png)
+
+---
+
+### Historical Dataset
+
+![CSV Dataset](images/books-csv.png)
+
+---
+
+### Email Notification
+
+![Email Alert](images/email-alert.png)
